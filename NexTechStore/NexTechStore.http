@@ -1,0 +1,35 @@
+@NexTechStore_HostAddress = http://localhost:5061
+
+### Public products
+GET {{NexTechStore_HostAddress}}/api/products
+Accept: application/json
+
+### Public categories
+GET {{NexTechStore_HostAddress}}/api/categories
+Accept: application/json
+
+### Login - demo admin
+POST {{NexTechStore_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@nextech.sa",
+  "password": "Admin@12345"
+}
+
+### Current user
+GET {{NexTechStore_HostAddress}}/api/auth/me
+Accept: application/json
+
+### Admin dashboard
+GET {{NexTechStore_HostAddress}}/api/dashboard
+Accept: application/json
+
+### Login - demo customer
+POST {{NexTechStore_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "customer@nextech.sa",
+  "password": "Customer@12345"
+}
