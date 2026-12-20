@@ -113,7 +113,7 @@ public interface IPayPalService
     Task VoidAuthorizationAsync(string authorizationId, CancellationToken cancellationToken = default);
 }
 
-// بيانات عنوان الشحن التي نرسلها إلى PayPal بدون إعادة إدخالها من العميل.
+// Shipping address sent to PayPal, so the customer does not type it again.
 public record PayPalShippingInfo(
     string FullName,
     string AddressLine1,

@@ -41,7 +41,7 @@ public class PayPalService : IPayPalService
                 {
                     experience_context = new
                     {
-                        // استخدام عنوان الشحن الذي اختاره العميل في المتجر بدل عنوان PayPal المحفوظ
+                        // Use the address the customer picked in the store, not the one saved in PayPal.
                         shipping_preference = "SET_PROVIDED_ADDRESS"
                     }
                 }
@@ -53,7 +53,7 @@ public class PayPalService : IPayPalService
                 {
                     custom_id = customId,
 
-                    // إرسال العنوان الذي أدخله العميل إلى PayPal حتى لا يضطر لإدخاله مرة أخرى.
+                    // Send the customer's address to PayPal so they do not enter it again.
                     shipping = new
                     {
                         name = new

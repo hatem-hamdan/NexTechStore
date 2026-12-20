@@ -122,7 +122,7 @@ public class NexTechStoreDbContext : DbContext
             entity.Property(x => x.CountryCode).HasMaxLength(2).IsRequired();
             entity.Property(x => x.City).HasMaxLength(100).IsRequired();
             entity.Property(x => x.StateProvinceRegion).HasMaxLength(150).IsRequired();
-            // اسم العمود في قاعدة البيانات هو Address وليس AddressLine
+            // The database column is named Address, not AddressLine.
             entity.Property(x => x.AddressLine)
                 .HasColumnName("Address")
                 .HasMaxLength(500)

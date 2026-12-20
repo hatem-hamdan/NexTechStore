@@ -135,11 +135,10 @@ Sensitive endpoints are rate limited:
 
 Normal product/category browsing is not unnecessarily rate limited.
 
-## التعديلات الأخيرة
+## Notes
 
-- الواجهة المحلية تعمل على `https://localhost:5173`.
-- الباك إند يسمح بأصل الواجهة HTTPS ويستخدم Cookies مع `Secure=true` و`SameSite=Lax`.
-- العنوان الآن يحتوي على الاسم الكامل، رقم الجوال، الدولة، المدينة، الولاية/المنطقة/المقاطعة، العنوان، و`PostalCode`.
-- `Confirm Phone Number` يتم التحقق منه في الواجهة فقط ولا يُحفظ في قاعدة البيانات.
-- عند الولايات المتحدة يظهر في الواجهة `ZIP Code` بينما اسم حقل قاعدة البيانات يبقى `PostalCode`.
-- PayPal يستقبل عنوان الشحن نفسه من الباك إند عند إنشاء طلب Sandbox.
+- The React frontend is a separate project and runs locally on `https://localhost:5173`.
+- Cookies use `Secure=true` and `SameSite=Lax`, so the frontend must run over HTTPS.
+- An address holds full name, phone, country, city, state/region, street and postal code.
+- PayPal receives the same shipping address from the backend when the sandbox order is created.
+- `Database/UPDATE-ADDRESSES.sql` upgrades an older database to the current address columns.
